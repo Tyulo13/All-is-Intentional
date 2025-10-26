@@ -1,0 +1,54 @@
+[gd_scene load_steps=7 format=3 uid="uid://cdj1txm4aqrli"]
+
+[ext_resource type="PackedScene" uid="uid://qr5fvovpvfbb" path="res://character_body_2d.tscn" id="1_vonw3"]
+[ext_resource type="Texture2D" uid="uid://y1hhqtxfg23y" path="res://REAL_ground_material.png" id="2_oi3di"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vonw3"]
+size = Vector2(337.49994, 216)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0b4ue"]
+size = Vector2(280, 690)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2txt"]
+size = Vector2(46, 197)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oi3di"]
+size = Vector2(973, 211.12512)
+
+[node name="Level" type="Node2D"]
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_vonw3")]
+position = Vector2(44, -80)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(399.25003, 1098.5)
+shape = SubResource("RectangleShape2D_vonw3")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(522.00006, 1096)
+scale = Vector2(2.6151898, 0.54522634)
+texture = ExtResource("2_oi3di")
+
+[node name="Sprite2D2" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(1391, 1097.0001)
+scale = Vector2(1.7835442, 0.55025125)
+texture = ExtResource("2_oi3di")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1882, 861)
+shape = SubResource("RectangleShape2D_0b4ue")
+
+[node name="Sprite2D3" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(1882.9999, 714)
+scale = Vector2(0.7088606, 2.4579146)
+texture = ExtResource("2_oi3di")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1254, 1011)
+shape = SubResource("RectangleShape2D_f2txt")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1521, 1094)
+shape = SubResource("RectangleShape2D_oi3di")
